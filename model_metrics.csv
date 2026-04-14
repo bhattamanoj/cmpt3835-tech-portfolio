@@ -1,0 +1,25 @@
+# Explainable AI for Solar Revenue Predictions
+
+## Project Summary
+This project focuses on model interpretation. We used feature importance outputs and explanation views to show which variables had the strongest effect on revenue prediction.
+
+## Problem
+A prediction alone is not enough for decision support. We also needed a way to explain why the model was making certain estimates.
+
+## What We Did
+- reviewed ranked feature importance outputs
+- used dashboard explanation views to support interpretation
+- highlighted the role of price, recent revenue history, and demand features
+- connected explainability to stakeholder trust
+
+## Tools Used
+Python, pandas, matplotlib, SHAP-style interpretation
+
+## Code
+- `code/xai_feature_review.py` – simple script to recreate a top feature chart
+- supporting CSV files for features and XAI samples
+
+## Main Evidence
+- feature importance chart
+- SHAP summary views
+- waterfall explanation for one prediction

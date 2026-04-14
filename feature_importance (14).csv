@@ -1,0 +1,8 @@
+streamlit run app.py
+
+This project uses a single Streamlit app to connect:
+- cleaned dashboard data
+- saved Random Forest model artifacts
+- model performance outputs
+- feature importance and explainability views
+- a small retrieval-based chatbot experience

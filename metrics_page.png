@@ -1,0 +1,27 @@
+# Solar Data Pipeline and Exploratory Analysis
+
+## Project Summary
+This project focuses on the early technical work behind the SPICE workflow. We organized the data pipeline, cleaned raw records, and used exploratory analysis to understand seasonal patterns, production behavior, and the relationship between production and revenue.
+
+## Problem
+The source files used different formats, different time scales, and different levels of detail. We had to prepare them properly before any machine learning work could start.
+
+## What We Did
+- removed invalid rows and unit rows
+- standardized dates and numeric fields
+- reviewed descriptive statistics
+- explored production trends and price relationships
+- prepared a cleaner dataset for later feature engineering and modeling
+
+## Tools Used
+Python, pandas, matplotlib, notebook workflow
+
+## Code
+- `code/SPICE_Lab3_Group-7.ipynb` – supporting notebook
+- `code/run_eda_analysis.py` – small reproducible script built from the project data
+
+## Main Evidence
+- cleaned data sample
+- descriptive statistics screenshot
+- inverter energy over time chart
+- pool price versus revenue chart

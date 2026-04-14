@@ -1,0 +1,29 @@
+# Streamlit Deployment for ML Decision Support
+
+## Project Summary
+This project highlights the deployment side of the SPICE workflow. We packaged the cleaned data, saved model artifacts, evaluation outputs, and user-facing pages into one Streamlit app that could be shared through a browser.
+
+## Problem
+We wanted the final result to be accessible to non-technical users, not only people working in notebooks or scripts.
+
+## What We Did
+- built a multi-page Streamlit interface
+- loaded saved model artifacts and CSV outputs
+- created a prediction page for user input
+- added performance and XAI pages
+- included a chatbot page for lightweight question answering
+
+## Tools Used
+Streamlit, Python, joblib, pandas, matplotlib
+
+## Code
+- `code/app.py` – deployed application file
+- `code/requirements.txt` – dependencies
+- `code/run_instructions.txt` – local run notes
+
+## Main Evidence
+- dashboard overview page
+- prediction page
+- metrics page
+- actual versus predicted dashboard view
+- XAI page and chatbot page
